@@ -1,0 +1,1 @@
+// JavaScript code for the project corresponding to index.html
