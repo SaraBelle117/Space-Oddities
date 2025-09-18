@@ -1,0 +1,1 @@
+// JavaScript code for the project corresponding to faq.html. Do not rename this file.
