@@ -1,0 +1,61 @@
+/* Stylesheet for Team Member 1 - Sara Theriault*/
+
+.page-hero{
+    padding: 3rem 0;
+    text-align: center;
+    background: #08113f;
+    color: white;
+}
+
+.page-hero h1{
+    font-size: 3rem;
+    /* text-transform: uppercase; */
+    /* letter-spacing: 5px; */
+    margin: 0;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.card-title{
+    font-size: 1.8rem;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    letter-spacing: 3px;
+}
+
+.card{
+    height: 850px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.card img{
+    height: 315px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.card-body{
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.card .list-group{
+    text-align: left;
+}
+
+.list-group-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.item-label{
+    font-weight: bold;
+}
