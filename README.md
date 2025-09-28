@@ -10,17 +10,21 @@ _(Fill this section with a short description of your project. Explain the purpos
 
 ---
 
-### Products Category 1 - Member 1
+### Index: Homepage by Griffin Volquartsen
 
-_(Fill this section with details about Member 1’s product category and products.)_
+-- TODO
 
----
+### Page 1: Planets Page by Sara Theriault
 
-### Products Category 2 - Member 2
+-- TODO 
 
-_(Fill this section with details about Member 2’s product category and products.)_
+### Page 2: Moons Page by Griffin Volquartsen
 
----
+-- TODO
+
+### Page 3: Dead Stars & Exotic Objects Page by Sara Theriault
+
+-- TODO
 
 ### Authors
 
