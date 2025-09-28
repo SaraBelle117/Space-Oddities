@@ -1,0 +1,1 @@
+// JavaScript code for the project corresponding to deadstars.html by Sara Theriault
