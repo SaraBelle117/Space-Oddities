@@ -9,38 +9,46 @@
     </head>
     <body>
 
-        <!-- Navbar -->
-        <nav class="navbar navbar-expand-sm navbar-light bg-light">
-            <button class="navbar-toggler" type="button" data-toggle="collapse"
-            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
-            aria-expanded="false" aria-label="Toggle navigation">
-            <span clas="navbar-toggler-icon"></span>
-            </button>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm navbar-dark fixed-top">
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav mx-auto justify-content-center">
-                    <li class="nav-item">
-                        <a class="nav-link" href="homepage.html">Homepage</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="planets.html">Planets</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="moons.html">Moons</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="deadstars.html">Dead Stars & Exotic Objects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="authors.html">Authors</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="faq.html">FAQ</a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-        <!-- End Navbar-->
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto justify-content-center">
+          <li class="nav-item">
+            <a class="nav-link" href="homepage.html">Homepage</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="planets.html">Planets</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="moons.html">Moons</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="deadstars.html"
+              >Dead Stars & Exotic Objects</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="authors.html">Authors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="faq.html">FAQ</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <!-- End Navbar-->
 
          <div class="page-hero">
             <div class="container">
@@ -48,66 +56,172 @@
             </div>
         </div>
 
-        <div class="album py5 bg-body-tertiary">
+        <div class="album py-5 bg-body-tertiary deadstars-page">
             <div class="container">
-                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
-                    <!-- Card #1: TODO-->
-                     <div class="col">
-                        <div class='card'>
-                            <!--TODO: Insert image -->
+                <div class="row g-4">
+                    <!-- Card #1: Neutron Stars-->
+                     <div class="col-12">
+                        <div class="card shadow-sm">
+                            <figure>
+                                <img src="assets/images/neutron-star.jpg" alt="Galaxy NGC 4696">
+                                <figcaption>
+                                Image: ESA/Hubble, licensed under
+                                    <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, 
+                                    via <a href="https://commons.wikimedia.org/wiki/File:NGC_4696_Hubble.jpg">Wikimedia Commons</a>.
+                                </figcaption>
+                            </figure>
                             <div class="card-body">
-                                
+                                <h5 class="card-title mb-2">Neutron Stars</h5>
+                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
+                                    Show info
+                                </button>
+                                <div class="js-panel mt-3" hidden>
+                                    <p>
+                                   A neutron star is what's left behind after a massive star explodes in a supernova and 
+                                   its core collapses. They're incredibly small, only about 10 km (6 miles) across, but
+                                   extremely heavy, often packing more than the mass of our Sun into that tiny space. 
+                                   They're mostly made of neutrons, formed when protons and electrons are squeezed together
+                                   under intense pressure. Neutron stars don't make their own heat anymore, but they can still
+                                   change if they crash into other stars or collect extra material. Most are held up by pressure
+                                   between neutrons, but if they get too massive (above 2 to 3 times the Sun's mass), that 
+                                   pressure can't hold them, and they collapse further into a black hole. 
+                                    </p>
+                                </div>
                             </div>
                         </div>
                      </div>
-                     <!-- Card #2: TODO-->
-                     <div class="col">
-                        <div class='card'>
+                     <!-- Card #2: Pulsars-->
+                     <div class="col-12">
+                        <div class="card shadow-sm">
                             <!--TODO: Insert image -->
                             <div class="card-body">
-                                
+                                <h5 class="card-title mb-2">Pulsars</h5>
+                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
+                                    Show info
+                                </button>
+                                <div class="js-panel mt-3" hidden>
+                                    <p>
+                                    A pulsar is a type of neutron star (the dense remnant of a collapsed Star)
+                                    that spins around rapidly and has a strong magnetic field. As it rotates, it
+                                    shoots out beams of radiation from its magnetic poles, and we only see them
+                                    when the beams point towards Earth, much like the beam of a lighthouse 
+                                    sweeping past. This creates the appearance of regular "pulses", with intervals
+                                    that can be as short as a few thousandths of a second. Because their timing is so
+                                    precise, pulsars have been used to test important physics ideas, such as proving 
+                                    the existence of gravitational waves, and even to discover the first planets 
+                                    outside of our solar system in 1992. Some pulsars are so consistent that they rival
+                                    or even surpass atomic clocks in accuracy. 
+                                    </p>
+                                </div>
                             </div>
                         </div>
                      </div>
-                     <!-- Card #3: TODO-->
-                     <div class="col">
-                        <div class='card'>
+                     <!-- Card #3: Quasars-->
+                     <div class="col-12">
+                        <div class="card shadow-sm">
                             <!--TODO: Insert image -->
                             <div class="card-body">
-                                
+                                <h5 class="card-title mb-2">Quasars</h5>
+                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
+                                    Show info
+                                </button>
+                                <div class="js-panel mt-3" hidden>
+                                    <p>
+                                   A quasar is one of the brightest objects in the universe, powered by a supermassive 
+                                   black hole at the center of the galaxy. As gas and dust spiral into the black hole,
+                                   they form a hot disc that gives off huge amounts of energy, often shining thousands of
+                                   times brighter than an entire galaxy like the Milky Way. Quasars are a type of active
+                                   galactic nucleus, meaning they're fueled by matter falling into the black holes, and
+                                   their great distances are revealed by their high redshifts. 
+                                    </p>
+                                </div>
                             </div>
                         </div>
                      </div>
-                     <!-- Card #4: TODO-->
-                     <div class="col">
-                        <div class='card'>
-                            <!--TODO: Insert image -->
+                     <!-- Card #4: Black Holess-->
+                     <div class="col-12">
+                        <div class="card shadow-sm">
+                            <img src="assets/images/black_hole.jpg" alt="Black hole">
                             <div class="card-body">
-                                
+                                <h5 class="card-title mb-2">Black Holes</h5>
+                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
+                                    Show info
+                                </button>
+                                <div class="js-panel mt-3" hidden>
+                                    <p>
+                                   A black hole is a region in space where gravity is so strong that nothing, not even light,
+                                   can escape. The edge of no return is called the <italic>event horizon</italic>. Black holes
+                                   form when very massive stars collapse at the end of their lives, and once formed, they can 
+                                   grow by pulling in gas, stars, or even other black holes. They can range from just a few times
+                                   the mass of the Sun to millions or billions of solar masses in the center of galaxies. Though
+                                   black holes themselves are invisible, astronomers detect them by watching how they affect 
+                                   nearby matter: gas and dust can swirl into a hot, glowing, disc, stars can be torn apart if they
+                                   get too close, and orbiting stars can reveal the black hole's mass. Supermassive black holes are
+                                   now known to sit at the center of most galaxies, including the Milky Way, where one called
+                                   Sagittarius A* holds about 4.3 million solar masses. Some black holes even power quasars, the
+                                   brightest objects in the universe. While Einstein's theory of relativity predicted their existence,
+                                   black holes were once thought of as just a mathematical idea - until discoveries in the 20th 
+                                   century proved they are real and common in our universe.
+                                    </p>
+                                </div>
                             </div>
                         </div>
                      </div>
-                     <!-- Card #5: TODO-->
-                     <div class="col">
-                        <div class='card'>
+                     <!-- Card #5: White Dwarfs-->
+                     <div class="col-12">
+                        <div class="card shadow-sm">
                             <!--TODO: Insert image -->
                             <div class="card-body">
-                                
+                                <h5 class="card-title mb-2">White Dwarfs</h5>
+                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
+                                    Show info
+                                </button>
+                                <div class="js-panel mt-3" hidden>
+                                    <p>
+                                   A white dwarf is the dense leftover core of a star that wasn't massive enough to 
+                                   become a neutron star or black hole. These stars, which make up over 97% of the
+                                   Milky Way's eventual fate, are about the size of Earth but can contain as much as
+                                   the Sun. They no longer fuse elements, so the light they give off comes only from 
+                                   leftover heat, which slowly fades as they cool. Most are made of carbon and oxygen,
+                                   though some can be made of helium or oxygen-neon-magnesium depending on the mass 
+                                   of the original star. White dwarfs are held up by electron degeneracy pressure, but
+                                   if one grows too close to the Chandrasekar limit (about 1.4 times the Sun's mass),
+                                   it can collapse and trigger a powerful Type Ia supernava. Over time, white dwarfs 
+                                   cool further, eventually becoming dark, crystallized objects called black dwarfs.
+                                   However, the universe is not yet old enough for any of these to exist.
+                                    </p>
+                                </div>
                             </div>
                         </div>
                      </div>
-                     <!-- Card #6: TODO-->
-                     <div class="col">
-                        <div class='card'>
+                     <!-- Card #6: Magnetars-->
+                     <div class="col-12">
+                        <div class="card shadow-sm">
                             <!--TODO: Insert image -->
                             <div class="card-body">
-                                
+                                <h5 class="card-title mb-2">Magnetars</h5>
+                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
+                                    Show info
+                                </button>
+                                <div class="js-panel mt-3" hidden>
+                                    <p>
+                                   A magnetar is a rare type of neutron star with an unbelievably strong magnetic 
+                                   field - billions to trillions of times stronger than Earth's. This magnetic energy 
+                                   powers bursts of high-energy radiation, including X-rays and gamma rays. First 
+                                   proposed in the early 1990s to explain unusual cosmic flashes called soft gamma 
+                                   repeaters, magnetars are now also linked to strange objects known as anomalous 
+                                   X-ray pulsars. Only a couple dozen magnetars are known, but they're some of the most 
+                                   extreme objects in the universe, and scientists think they may even be responsible 
+                                   for mysterious fast radio bursts detected from space. 
+                                    </p>
+                                </div>
                             </div>
                         </div>
                      </div>
                 </div>
             </div>
         </div>
-
     </body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="deadstars.js"></script>
 </html>
