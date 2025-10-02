@@ -1,1 +1,74 @@
-// JSON data for the project. Do not rename this file
+{
+  "europa": {
+    "name": "Europa",
+    "image": "assets/images/europa.png",
+    "description": "Europa, one of Jupiter’s Galilean moons, is covered in a layer of ice beneath which scientists believe a global ocean exists. This subsurface ocean may contain more than twice the water found on Earth, making it a prime candidate in the search for extraterrestrial life. Europa’s surface is covered with ridges and fractures caused by tidal forces from Jupiter’s gravity. Fun fact: Europa’s ice is constantly shifting, creating a surface that is surprisingly young and geologically active.",
+    "facts": {
+      "Mass": "4.8 × 10^22 kg",
+      "Average Temperature": "-160°C",
+      "Age": "4.5 billion years",
+      "Gravity": "1.315 m/s²",
+      "Radius": "1,560 km"
+    }
+  },
+  "titan": {
+    "name": "Titan",
+    "image": "assets/images/titan.jpg",
+    "description": "Titan is Saturn’s largest moon and is unique for its thick nitrogen-rich atmosphere, which is denser than Earth’s. Its surface features lakes and rivers of liquid methane and ethane, giving it a hydrological cycle similar to Earth's. Scientists are fascinated by Titan because its complex organic chemistry may resemble early Earth conditions. Fun fact: Titan’s atmosphere creates a hazy orange glow, so if you were standing on its surface, the sun would appear as a tiny, dim point of light.",
+    "facts": {
+      "Mass": "1.35 × 10^23 kg",
+      "Average Temperature": "-179°C",
+      "Age": "4.5 billion years",
+      "Gravity": "1.352 m/s²",
+      "Radius": "2,575 km"
+    }
+  },
+  "ganymede": {
+    "name": "Ganymede",
+    "image": "assets/images/ganymede.png",
+    "description": "Ganymede is the largest moon in the solar system and even surpasses the size of Mercury. It has a magnetic field, a unique trait among moons, and a likely subsurface ocean that may contain more water than all of Earth’s oceans combined. Its surface is a mix of highly cratered dark regions and younger, lighter terrain with grooves and ridges. Fun fact: Ganymede experiences auroras near its poles caused by interactions with Jupiter’s magnetosphere.",
+    "facts": {
+      "Mass": "1.48 × 10^23 kg",
+      "Average Temperature": "-163°C",
+      "Age": "4.5 billion years",
+      "Gravity": "1.428 m/s²",
+      "Radius": "2,634 km"
+    }
+  },
+  "callisto": {
+    "name": "Callisto",
+    "image": "assets/images/callisto.jpg",
+    "description": "Callisto is heavily cratered and represents one of the oldest surfaces in the solar system, largely unchanged for billions of years. Unlike other Galilean moons, Callisto shows little sign of internal geological activity. Scientists believe it may have a subsurface ocean, although it is buried much deeper beneath the surface than Europa’s. Fun fact: Callisto’s surface is so old that it preserves a record of nearly every asteroid and comet impact in its region of space.",
+    "facts": {
+      "Mass": "1.08 × 10^23 kg",
+      "Average Temperature": "-139°C",
+      "Age": "4.5 billion years",
+      "Gravity": "1.235 m/s²",
+      "Radius": "2,410 km"
+    }
+  },
+  "io": {
+    "name": "Io",
+    "image": "assets/images/io.jpg",
+    "description": "Io, one of Jupiter’s moons, is the most volcanically active body in the solar system, with hundreds of volcanoes constantly reshaping its surface. Its intense volcanic activity is powered by tidal heating caused by gravitational interactions with Jupiter and other Galilean moons. The surface is dotted with sulfur and silicate lava flows, giving it vibrant colors. Fun fact: Io has mountains taller than Mount Everest, some formed by tectonic processes rather than volcanic activity.",
+    "facts": {
+      "Mass": "8.93 × 10^22 kg",
+      "Average Temperature": "-143°C",
+      "Age": "4.5 billion years",
+      "Gravity": "1.796 m/s²",
+      "Radius": "1,821 km"
+    }
+  },
+  "mimas": {
+    "name": "Mimas",
+    "image": "assets/images/mimas.jpg",
+    "description": "Mimas, a small moon of Saturn, is famous for its enormous crater called Herschel, which spans nearly one-third of its diameter. Its surface is heavily cratered, indicating little geological activity over billions of years. Despite its small size, Mimas’ orbit and characteristics help scientists understand the complex gravitational interactions within Saturn’s system. Fun fact: Because of its crater, Mimas is often nicknamed the 'Death Star Moon' after the Star Wars space station.",
+    "facts": {
+      "Mass": "3.75 × 10^19 kg",
+      "Average Temperature": "-209°C",
+      "Age": "4.5 billion years",
+      "Gravity": "0.064 m/s²",
+      "Radius": "198 km"
+    }
+  }
+}

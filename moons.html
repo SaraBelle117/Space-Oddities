@@ -10,7 +10,27 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/styles-griffin.css" />
+    <style>
+      #moon-display img {
+        max-width: 300px;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+      }
+      #moon-display {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 0.75rem;
+        padding: 1.25rem;
+      }
+      #moon-description {
+        max-width: 720px;
+      }
+    </style>
   </head>
+
   <body>
     <!-- Navbar -->
     <nav class="navbar navbar-expand-sm navbar-dark fixed-top">
@@ -29,13 +49,13 @@
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="navbar-nav mx-auto justify-content-center">
           <li class="nav-item">
-            <a class="nav-link" href="index.html">Homepage</a>
+            <a class="nav-link" href="homepage.html">Homepage</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="planets.html">Planets</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="page3.html">Moons</a>
+            <a class="nav-link" href="moons.html">Moons</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="deadstars.html"
@@ -52,5 +72,61 @@
       </div>
     </nav>
     <!-- End Navbar-->
+    <br /><br /><br /><br /><br />
+
+    <div class="bg-dark text-light p-4">
+      <div class="container">
+        <h1 class="text-center mb-4">Explore Moons</h1>
+        <!-- Buttons for Moons -->
+        <div class="d-flex justify-content-center gap-3 flex-wrap mb-4">
+          <button class="btn btn-outline-info moon-btn" data-moon="europa">
+            Europa
+          </button>
+          <button class="btn btn-outline-info moon-btn" data-moon="titan">
+            Titan
+          </button>
+          <button class="btn btn-outline-info moon-btn" data-moon="ganymede">
+            Ganymede
+          </button>
+          <button class="btn btn-outline-info moon-btn" data-moon="callisto">
+            Callisto
+          </button>
+          <button class="btn btn-outline-info moon-btn" data-moon="io">
+            Io
+          </button>
+          <button class="btn btn-outline-info moon-btn" data-moon="mimas">
+            Mimas
+          </button>
+        </div>
+
+        <!-- Display Area -->
+        <div id="moon-display" class="card bg-dark text-light shadow-lg p-3">
+          <div class="row align-items-center">
+            <!-- Moon Image -->
+            <div class="col-md-4 text-center">
+              <img
+                id="moon-image"
+                src=""
+                alt=""
+                class="img-fluid d-none mb-3"
+              />
+            </div>
+
+            <!-- Moon Info -->
+            <div class="col-md-8">
+              <h2 id="moon-name">Pick a Moon</h2>
+              <p id="moon-description">
+                Click on a moon above to learn more about it.
+              </p>
+              <ul
+                id="moon-facts"
+                class="list-group list-group-flush text-light"
+              ></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="moons.js"></script>
   </body>
 </html>
