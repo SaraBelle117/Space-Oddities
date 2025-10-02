@@ -1,1 +1,0 @@
-// JavaScript code for the project corresponding to page3.html. Rename the file as per your project idea and make sure to include the author's name at the top in comments
