@@ -71,4 +71,47 @@
       "Radius": "198 km"
     }
   }
+  ,
+  "homepage": {
+    "planets": {
+      "title": "Planets",
+      "image": "assets/images/earth.jpg",
+      "alt": "Earth",
+      "text": "Learn about the planets of our solar system that we call home.",
+      "link": "planets.html",
+      "button": "Explore Planets"
+    },
+    "moons": {
+      "title": "Moons",
+      "image": "assets/images/moon.jpg",
+      "alt": "Earth's Moon",
+      "text": "Discover unique and mysterious moons orbiting planets near and far.",
+      "link": "moons.html",
+      "button": "Discover Moons"
+    },
+    "deadstars": {
+      "title": "Dead Stars & Exotic Objects",
+      "image": "assets/images/black_hole.jpg",
+      "alt": "Black hole",
+      "text": "Learn about black holes, neutron stars, and other space oddities.",
+      "link": "deadstars.html",
+      "button": "Learn More"
+    },
+    "authors": {
+      "title": "Authors",
+      "image": "assets/images/authors.jpg",
+      "alt": "Authors",
+      "text": "Meet the authors who have put together this resource.",
+      "link": "authors.html",
+      "button": "Meet the Authors"
+    },
+    "faq": {
+      "title": "FAQ",
+      "image": "assets/images/question.png",
+      "alt": "Question mark",
+      "text": "Have questions about space? We try our best to answer the most common ones here!",
+      "link": "faq.html",
+      "button": "Read FAQ"
+    }
+  }
 }
