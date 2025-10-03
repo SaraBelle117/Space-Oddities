@@ -12,7 +12,7 @@
         const open = !panel.hidden;
         panel.hidden = open;
         btn.setAttribute('aria-expanded', String(!open));
-        btn.textContent = open ? 'Show info' : 'Hide info';
+        btn.textContent = open ? 'Show description' : 'Hide description';
 
     });
 })();

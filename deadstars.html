@@ -7,7 +7,7 @@
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
         <link rel="stylesheet" href="assets/styles-sara.css">
     </head>
-    <body>
+    <body class="bg-dark">
 
     <!-- Navbar -->
     <nav class="navbar navbar-expand-sm navbar-dark fixed-top">
@@ -56,11 +56,11 @@
             </div>
         </div>
 
-        <div class="album py-5 bg-body-tertiary deadstars-page">
+        <div class="album py-5 deadstars-page">
             <div class="container">
                 <div class="row g-4">
                     <!-- Card #1: Neutron Stars-->
-                     <div class="col-12">
+                     <div class="col-md-6">
                         <div class="card shadow-sm">
                             <figure>
                                 <img src="assets/images/neutron-star.jpg" alt="Galaxy NGC 4696">
@@ -72,8 +72,8 @@
                             </figure>
                             <div class="card-body">
                                 <h5 class="card-title mb-2">Neutron Stars</h5>
-                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
-                                    Show info
+                                <button type="button" class="btn btn-sm btn-outline-light js-toggle" aria-expanded="false">
+                                    Show description
                                 </button>
                                 <div class="js-panel mt-3" hidden>
                                     <p>
@@ -91,13 +91,13 @@
                         </div>
                      </div>
                      <!-- Card #2: Pulsars-->
-                     <div class="col-12">
+                     <div class="col-md-6">
                         <div class="card shadow-sm">
-                            <!--TODO: Insert image -->
+                            <img src="assets/images/pulsar.jpg" alt="Pulsar (ChandraXRay-WiseIR-)">
                             <div class="card-body">
                                 <h5 class="card-title mb-2">Pulsars</h5>
-                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
-                                    Show info
+                                <button type="button" class="btn btn-sm btn-outline-light js-toggle" aria-expanded="false">
+                                    Show description
                                 </button>
                                 <div class="js-panel mt-3" hidden>
                                     <p>
@@ -117,13 +117,20 @@
                         </div>
                      </div>
                      <!-- Card #3: Quasars-->
-                     <div class="col-12">
+                     <div class="col-md-6">
                         <div class="card shadow-sm">
-                            <!--TODO: Insert image -->
+                            <figure>
+                                <img src="assets/images/quasars.jpg" alt="Quasars">
+                                <figcaption>
+                                     <a href="https://commons.wikimedia.org/wiki/File:Artist%27s_rendering_ULAS_J1120%2B0641.jpg">ESO/M. Kornmesser</a>, 
+                                     <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
+                                </figcaption>
+                            </figure>
+                           
                             <div class="card-body">
                                 <h5 class="card-title mb-2">Quasars</h5>
-                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
-                                    Show info
+                                <button type="button" class="btn btn-sm btn-outline-light js-toggle" aria-expanded="false">
+                                    Show description
                                 </button>
                                 <div class="js-panel mt-3" hidden>
                                     <p>
@@ -139,13 +146,22 @@
                         </div>
                      </div>
                      <!-- Card #4: Black Holess-->
-                     <div class="col-12">
+
+                     <div class="col-md-6">
                         <div class="card shadow-sm">
-                            <img src="assets/images/black_hole.jpg" alt="Black hole">
+
+                            <figure>
+                                <img src="assets/images/black_hole.jpg" alt="Black hole">
+                                <figcaption>
+                                By <a href="https://en.wikipedia.org/wiki/en:Event_Horizon_Telescope" class="extiw" title="w:en:Event Horizon Telescope"><span title="project to create a global interferometric telescope array">Event Horizon Telescope</span></a>, uploader cropped and converted TIF to JPG - This image has been extracted from another file, <a href="https://creativecommons.org/licenses/by/4.0" title="Creative Commons Attribution 4.0">CC BY 4.0</a>, 
+                                 <a href="https://commons.wikimedia.org/w/index.php?curid=77925953">Link</a>
+                                </figcaption>
+                            </figure>
+
                             <div class="card-body">
                                 <h5 class="card-title mb-2">Black Holes</h5>
-                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
-                                    Show info
+                                <button type="button" class="btn btn-sm btn-outline-light js-toggle" aria-expanded="false">
+                                    Show description
                                 </button>
                                 <div class="js-panel mt-3" hidden>
                                     <p>
@@ -168,13 +184,20 @@
                         </div>
                      </div>
                      <!-- Card #5: White Dwarfs-->
-                     <div class="col-12">
+                     <div class="col-md-6">
                         <div class="card shadow-sm">
-                            <!--TODO: Insert image -->
+                            <figure>
+                                <img src="assets/images/white-dwarf.png" alt="White dwarf">
+                                <figcaption>
+                                By NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester); modified by 
+                                <a href="//commons.wikimedia.org/wiki/User:Bokus" title="User:Bokus">Bokus</a> - <a rel="nofollow" class="external free" href="http://www.spacetelescope.org/images/heic0516a/">http://www.spacetelescope.org/images/heic0516a/</a> - <a href="//commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.jpg" title="File:Sirius A and B Hubble photo.jpg">File:Sirius A and B Hubble photo.jpg</a>, Public Domain, 
+                                <a href="https://commons.wikimedia.org/w/index.php?curid=1271789">Link</a>
+                                </figcaption>
+                            </figure>
                             <div class="card-body">
                                 <h5 class="card-title mb-2">White Dwarfs</h5>
-                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
-                                    Show info
+                                <button type="button" class="btn btn-sm btn-outline-light js-toggle" aria-expanded="false">
+                                    Show description
                                 </button>
                                 <div class="js-panel mt-3" hidden>
                                     <p>
@@ -195,13 +218,20 @@
                         </div>
                      </div>
                      <!-- Card #6: Magnetars-->
-                     <div class="col-12">
+                     <div class="col-md-6">
                         <div class="card shadow-sm">
-                            <!--TODO: Insert image -->
+                            <img src="assets/images/magnetar.jpg" alt="Magnetar by ESO/L. Calçada">
+                            <figure>
+                                <figcaption>
+                                    By ESO/L. Calçada - <a rel="nofollow" class="external free" 
+                                    href="http://www.eso.org/public/images/eso1415a/">http://www.eso.org/public/images/eso1415a/</a>, <a href="https://creativecommons.org/licenses/by/4.0" title="Creative Commons Attribution 4.0">CC BY 4.0</a>, 
+                                    <a href="https://commons.wikimedia.org/w/index.php?curid=32798690">Link</a>
+                                </figcaption>
+                            </figure>
                             <div class="card-body">
                                 <h5 class="card-title mb-2">Magnetars</h5>
-                                <button type="button" class="btn btn-sm btn-outline-dark js-toggle" aria-expanded="false">
-                                    Show info
+                                <button type="button" class="btn btn-sm btn-outline-light js-toggle" aria-expanded="false">
+                                    Show description
                                 </button>
                                 <div class="js-panel mt-3" hidden>
                                     <p>
