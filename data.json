@@ -71,4 +71,63 @@
       "Radius": "198 km"
     }
   }
+  ,
+  "homepage": {
+    "planets": {
+      "title": "Planets",
+      "image": "assets/images/earth.jpg",
+      "alt": "Earth",
+      "text": "Learn about the planets of our solar system that we call home.",
+      "link": "planets.html",
+      "button": "Explore Planets"
+    },
+    "moons": {
+      "title": "Moons",
+      "image": "assets/images/moon.jpg",
+      "alt": "Earth's Moon",
+      "text": "Discover unique and mysterious moons orbiting planets near and far.",
+      "link": "moons.html",
+      "button": "Discover Moons"
+    },
+    "deadstars": {
+      "title": "Dead Stars & Exotic Objects",
+      "image": "assets/images/black_hole.jpg",
+      "alt": "Black hole",
+      "text": "Learn about black holes, neutron stars, and other space oddities.",
+      "link": "deadstars.html",
+      "button": "Learn More"
+    },
+    "authors": {
+      "title": "Authors",
+      "image": "assets/images/nebula.jpg",
+      "alt": "Authors",
+      "text": "Meet the authors who have put together this resource.",
+      "link": "authors.html",
+      "button": "Meet the Authors"
+    },
+    "faq": {
+      "title": "FAQ",
+      "image": "assets/images/question.png",
+      "alt": "Question mark",
+      "text": "Have questions about space? We try our best to answer the most common ones here!",
+      "link": "faq.html",
+      "button": "Read FAQ"
+    }
+  }
+  ,
+  "authors": [
+    {
+      "name": "Griffin Volquartsen",
+      "email": "griffinv@iastate.edu",
+      "img": "assets/images/griffin.jpg",
+      "bio": "Griffin is a software engineering student at Iowa State University. He has an interest in web-development, machine learning, and embedded systems. When he is not in class, he enjoys playing basketball, playing video games, and watching sports."
+    },
+    {
+      "name": "Sara Theriault",
+      "email": "sarab117@IASTATE.EDU",
+      "img": "assets/images/sara.png",
+      "bio": "Sara is a software engineering student at Iowa State University. Her hobbies include playing video games, watching anime, crocheting, singing, and gardening. When she's not busy studying, she enjoys taking her corgi and cat on walks together."
+
+    }
+  ]
 }
