@@ -54,6 +54,12 @@
       margin-top: 15px;
       max-width: 700px;
     }
+
+    main header .lead {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+    }
     .hero .btn {
       margin-top: 30px;
       padding: 12px 24px;
@@ -102,4 +108,104 @@
   object-fit: contain; 
   background: #000;    
   padding: 10px;
+}
+
+
+/*Author Page Cards*/
+#authors-list .card-img-top {
+  height: 140px;
+  object-fit: cover;
+}
+
+
+#authors-list {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+
+
+.two-authors {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+
+@media (min-width: 576px) {
+  .two-authors {
+    justify-content: space-between;
+  }
+  .two-authors > .col-12.col-sm-6.col-md-4,
+  .two-authors > .col-12.col-sm-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    box-sizing: border-box;
+  }
+
+  
+  .two-authors .card {
+    max-width: 340px; 
+    width: 100%;
+    margin: 0;
+  }
+
+  .two-authors .card .card-body {
+    padding: 0.75rem 0.9rem;
+  }
+  .two-authors {
+    width: 100%;
+  }
+  .two-authors {
+    position: relative;
+    padding: 1.5rem 0; 
+  }
+  .two-authors {
+    min-height: 600px; 
+  }
+  .two-authors > .author-left {
+    position: absolute;
+    left: 25%;
+    top: calc(50% + 40px); 
+    transform: translate(-50%, -50%);
+  }
+  .two-authors > .author-right {
+    position: absolute;
+    left: 75%;
+    top: calc(50% + 40px);
+    transform: translate(-50%, -50%);
+  }
+
+  .two-authors::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.12);
+    transform: translateX(-50%);
+    border-radius: 2px;
+  }
+  .two-authors > .col-12.col-sm-6.col-md-4,
+  .two-authors > .col-12.col-sm-6 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .two-authors > .col-12.col-sm-6:first-child .card {
+    margin-right: 8px;
+  }
+  .two-authors > .col-12.col-sm-6:last-child .card {
+    margin-left: 8px;
+  }
+  .two-authors > .author-left {
+    justify-content: center;
+  }
+  .two-authors > .author-right {
+    justify-content: center;
+  }
 }
