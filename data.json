@@ -99,7 +99,7 @@
     },
     "authors": {
       "title": "Authors",
-      "image": "assets/images/authors.jpg",
+      "image": "assets/images/nebula.jpg",
       "alt": "Authors",
       "text": "Meet the authors who have put together this resource.",
       "link": "authors.html",
@@ -114,4 +114,20 @@
       "button": "Read FAQ"
     }
   }
+  ,
+  "authors": [
+    {
+      "name": "Griffin Volquartsen",
+      "email": "griffinv@iastate.edu",
+      "img": "assets/images/griffin.jpg",
+      "bio": "Griffin is a software engineering student at Iowa State University. He has an interest in web-development, machine learning, and embedded systems. When he is not in class, he enjoys playing basketball, playing video games, and watching sports."
+    },
+    {
+      "name": "Sara Theriault",
+      "email": "sarab117@IASTATE.EDU",
+      "img": "assets/images/sara.png",
+      "bio": "Sara is a software engineering student at Iowa State University. Her hobbies include playing video games, watching anime, crocheting, singing, and gardening. When she's not busy studying, she enjoys taking her corgi and cat on walks together."
+
+    }
+  ]
 }
