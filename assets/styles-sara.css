@@ -211,6 +211,7 @@ figure figcaption {
 }
 
 /* Accordion */
+
 .accordion-item{
 background-color: black;
 border: 1px solid #0e0560;
@@ -226,8 +227,7 @@ border: 1px solid #0e0560;
     background-color: black
 }
 
-.accordion-button::not(.collapsed){
+.accordion-button:not(.collapsed){
     background-color: black;
-    color: white;
-    box-shadow: none;
+    color: #17bedb;
 }
