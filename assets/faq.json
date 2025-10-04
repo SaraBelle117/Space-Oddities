@@ -1,0 +1,31 @@
+[
+    {
+        "q": "Why is Pluto included even if it's a dwarf planet?", 
+        "a": "Pluto was once considered a planet, up until its reclassification in 2006. Though it may be smaller than the other planets, we still find it a fascinating object that is a part of our solar system."
+    },
+    {
+        "q": "Why do some temperatures look different across sites?", 
+        "a": "Average temperature can mean surface, cloud-top, or effective temperature depending on the planet. We note the common convention used for each page."
+    },
+    {
+        "q": "What is the difference between a gas giant and an ice giant?", 
+        "a": "Gas giants (Jupiter, Saturn) are mostly hydrogen and helium. Ice giants (Uranus, Neptune) contain water, ammonia, and methane in deep layers."
+    },
+    {
+        "q": "Why does Mercury have such extreme day-night temperatures?", 
+        "a": "It has almost no atmosphere due to heat, and it rotates slowly, so days get very hot and nights very cold."
+    },
+    {
+        "q": "What does the universe expanding actually mean?", 
+        "a": "The space between unbound galaxies is stretching. It's not galaxies flying through space; the space itself grows, so average distances increases."
+    },
+    {
+        "q": "Where do the facts on this website come from?", 
+        "a": "Primarily NASA, ESA, and peer-reviewed sources. We paraphrase for clarity and cite image credits on each page."
+    },
+    {
+        "q": "Can I reuse the images from this website?", 
+        "a": "Many NASA/ESA images are public domain or permissive. Always check each credit line before you reuse. "
+    }
+
+]
