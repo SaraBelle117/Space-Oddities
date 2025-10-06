@@ -8,15 +8,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
 async function initPlanetsPage() {
         const cards = document.querySelectorAll('.card[data-planet]');
-        const factButtons = document.querySelectorAll('[data-action = "toggle-fact"]');
+        const factButtons = document.querySelectorAll('[data-action="toggle-fact"]');
 
         //fetch facts from JSON file
-        let facts = null;
+        let data = null;
         try {
             const res = await fetch('assets/planets.json', { cache: 'no-store'});
             if(!res.ok) throw new Error(`HTTP ${res.status}`);
 
-            facts = await res.json();
+            data = await res.json();
         } catch(err){
             console.error('[planets] Failed to load facts:', err);
             document.querySelectorAll('[data-fact]').forEach((p) => {
@@ -30,12 +30,23 @@ async function initPlanetsPage() {
         //populate each card's fact text from JSON
         cards.forEach((card) => {
             const key = card.dataset.planet;
-            const p = card.querySelector('[data-fact]');
+            const planet = data?.[key];
 
-            if(!p) return;
-        
-            const fact = facts?.[key];
-            p.textContent = (typeof fact === 'string' && fact.trim()) ? fact : 'No fact available yet.';
+            if(!planet || typeof planet !== 'object') return; 
+
+            //fill short fields via data-field
+            card.querySelectorAll('[data-field]').forEach((el) => {
+                const field = el.getAttribute('data-field');
+                const val = planet[field];
+                el.textContent = (val ?? '').toString().trim() || '-';
+            });
+
+            //fill the about-me section
+            const about = planet['about-me'];
+            const p = card.querySelector('[data-fact]');
+            if(p) {
+                p.textContent = ((about ?? '').toString().trim()) || 'No details available.';
+            }
         });
 
         //set up the interesting fact button
