@@ -2,7 +2,7 @@
 
 html, body {
     height: 100%;
-    background-color: black;
+    background-color: black !important;
     color: white;
     scroll-behavior: smooth;
 }
@@ -45,8 +45,7 @@ body {
 
 .card-title{
     font-size: 1.8rem;
-    font-family: sans-serif;
-    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     text-align: center;
     color: white;
     letter-spacing: 3px;
@@ -202,6 +201,17 @@ figure figcaption {
     border-color: #0ff;
 }
 
+.deadstars-page {
+    --bs-body-bg: black;
+    --bs-secondary-bg: black;
+    --bs-tertiary-bg: black;
+}
+
+.deadstars-page .bg-white, 
+.deadstars-page .bg-light {
+    background-color: black !important;
+}
+
 .bg-body,
 .bg-body-secondary,
 .bg-body-tertiary,
@@ -229,4 +239,8 @@ border: 1px solid #0e0560;
 .accordion-button:not(.collapsed){
     background-color: black;
     color: #17bedb;
+}
+
+.album {
+  background-color: black !important;
 }

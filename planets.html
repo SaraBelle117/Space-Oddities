@@ -52,6 +52,11 @@
         <div class="page-hero">
             <div class="container">
                 <h1>Planets</h1>
+                <p class="lead mt-3">
+                    From Mercury to Neptune - and even Pluto - explore key facts 
+                    about each world in our Solar System. Click <strong>"Learn More"</strong>
+                    to reveal descriptions about each planet.
+                </p>
             </div>
         </div>
 
@@ -161,6 +166,54 @@
                             <img src="assets/images/earth.jpg" alt="Earth by NASA on February 8, 2002">
                              <div class="card-body">
                                 <h5 class="card-title">Earth</h5>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">
+                                        <span class="item-label">Orbital period: </span>
+                                        <span data-field="orbital-period"></span>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <span class="item-label">Distance from Sun: </span> 
+                                        <span data-field="distance-from-sun"></span>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <span class="item-label">Age: </span>
+                                        <span data-field="age"></span>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <span class="item-label">Radius: </span>
+                                        <span data-field="radius"></span>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <span class="item-label">Mass: </span>
+                                        <span data-field="mass"></span>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <span class="item-label">Gravity: </span>
+                                        <span data-field="gravity"></span>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <span class="item-label">Number of moons: </span>
+                                        <span data-field="number-moons"></span>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <span class="item-label">Average temperature: </span>
+                                        <span data-field="avg-temp"></span>
+                                    </li>
+                                </ul>
+                                <!-- Button for EARTH -->
+                                 <button class="btn btn-sm learnmore-btn" type="button" data-action="toggle-fact" aria-expanded="false">
+                                    Learn more ▾
+                                 </button>
+                                 <p class="mt-3 mb-0" data-fact hidden></p>
+                            </div>
+                      </div>
+                    </div>
+                    <!-- Card #3: EARTH -->
+                    <div class="col">
+                        <div class="card" data-planet="mars">
+                            <img src="assets/images/mars.jpg" alt="Earth by NASA on February 8, 2002">
+                             <div class="card-body">
+                                <h5 class="card-title">Mars</h5>
                                 <ul class="list-group list-group-flush">
                                     <li class="list-group-item">
                                         <span class="item-label">Orbital period: </span>
